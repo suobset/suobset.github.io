@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    
+        <script>
+            L_NO_TOUCH = false;
+            L_DISABLE_3D = false;
+        </script>
+    
+    <style>html, body {width: 100%;height: 100%;margin: 0;padding: 0;}</style>
+    <style>#map {position:absolute;top:0;bottom:0;right:0;left:0;}</style>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_d323b0647d1d345eb886ed883c1694b6 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_d323b0647d1d345eb886ed883c1694b6" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_d323b0647d1d345eb886ed883c1694b6 = L.map(
+                "map_d323b0647d1d345eb886ed883c1694b6",
+                {
+                    center: [36.26074823076924, 10.082273769230767],
+                    crs: L.CRS.EPSG3857,
+                    zoom: 2,
+                    zoomControl: true,
+                    preferCanvas: false,
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_2c16f710e45834127c6a06bd6871f38f = L.tileLayer(
+                "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {"attribution": "Data by \u0026copy; \u003ca target=\"_blank\" href=\"http://openstreetmap.org\"\u003eOpenStreetMap\u003c/a\u003e, under \u003ca target=\"_blank\" href=\"http://www.openstreetmap.org/copyright\"\u003eODbL\u003c/a\u003e.", "detectRetina": false, "maxNativeZoom": 18, "maxZoom": 18, "minZoom": 0, "noWrap": false, "opacity": 1, "subdomains": "abc", "tms": false}
+            ).addTo(map_d323b0647d1d345eb886ed883c1694b6);
+        
+    
+            var marker_a1cc090715f4958f0bde5ea02d773678 = L.marker(
+                [28.6139, 77.209],
+                {}
+            ).addTo(map_d323b0647d1d345eb886ed883c1694b6);
+        
+    
+        var popup_e5b577e9ae39be96ab2d60d4dafe0274 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_caf4226bd85afb0d5987dab9fa20c9cf = $(`<div id="html_caf4226bd85afb0d5987dab9fa20c9cf" style="width: 100.0%; height: 100.0%;">Delhi, India</div>`)[0];
+                popup_e5b577e9ae39be96ab2d60d4dafe0274.setContent(html_caf4226bd85afb0d5987dab9fa20c9cf);
+            
+        
+
+        marker_a1cc090715f4958f0bde5ea02d773678.bindPopup(popup_e5b577e9ae39be96ab2d60d4dafe0274)
+        ;
+
+        
+    
+    
+            var marker_39b290a2e7cee3a8807fa39a0b358434 = L.marker(
+                [26.8467, 80.9462],
+                {}
+            ).addTo(map_d323b0647d1d345eb886ed883c1694b6);
+        
+    
+        var popup_a6d631459ad66ca5734c0d5f85318047 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_8c9a9e407777489ba8a3fdae0d652886 = $(`<div id="html_8c9a9e407777489ba8a3fdae0d652886" style="width: 100.0%; height: 100.0%;">Lucknow, India</div>`)[0];
+                popup_a6d631459ad66ca5734c0d5f85318047.setContent(html_8c9a9e407777489ba8a3fdae0d652886);
+            
+        
+
+        marker_39b290a2e7cee3a8807fa39a0b358434.bindPopup(popup_a6d631459ad66ca5734c0d5f85318047)
+        ;
+
+        
+    
+    
+            var marker_180b8d9a12a88b14961b6f402094d81a = L.marker(
+                [15.2993, 74.124],
+                {}
+            ).addTo(map_d323b0647d1d345eb886ed883c1694b6);
+        
+    
+        var popup_f3cc75f921c2a998f84ae88af0c49f7a = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_168b280f3846983701194113d520744b = $(`<div id="html_168b280f3846983701194113d520744b" style="width: 100.0%; height: 100.0%;">Goa, India</div>`)[0];
+                popup_f3cc75f921c2a998f84ae88af0c49f7a.setContent(html_168b280f3846983701194113d520744b);
+            
+        
+
+        marker_180b8d9a12a88b14961b6f402094d81a.bindPopup(popup_f3cc75f921c2a998f84ae88af0c49f7a)
+        ;
+
+        
+    
+    
+            var marker_d5d953680fbbb98b11dc37d33962f21b = L.marker(
+                [11.7401, 92.6586],
+                {}
+            ).addTo(map_d323b0647d1d345eb886ed883c1694b6);
+        
+    
+        var popup_6b6368bb1a4d3314f299fe3c27a9d48e = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_f36845b27c39f02f217b46e7bc6e899e = $(`<div id="html_f36845b27c39f02f217b46e7bc6e899e" style="width: 100.0%; height: 100.0%;">Andaman &amp; Nicobar Islands, India</div>`)[0];
+                popup_6b6368bb1a4d3314f299fe3c27a9d48e.setContent(html_f36845b27c39f02f217b46e7bc6e899e);
+            
+        
+
+        marker_d5d953680fbbb98b11dc37d33962f21b.bindPopup(popup_6b6368bb1a4d3314f299fe3c27a9d48e)
+        ;
+
+        
+    
+    
+            var marker_8a6fc2a74308bf943da93b22fa6ba7cd = L.marker(
+                [25.276987, 55.296249],
+                {}
+            ).addTo(map_d323b0647d1d345eb886ed883c1694b6);
+        
+    
+        var popup_c749504d68298f0c3dfcc72fe073fb74 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_1de865855800bd4df9b654791118fd4f = $(`<div id="html_1de865855800bd4df9b654791118fd4f" style="width: 100.0%; height: 100.0%;">Dubai, U.A.E.</div>`)[0];
+                popup_c749504d68298f0c3dfcc72fe073fb74.setContent(html_1de865855800bd4df9b654791118fd4f);
+            
+        
+
+        marker_8a6fc2a74308bf943da93b22fa6ba7cd.bindPopup(popup_c749504d68298f0c3dfcc72fe073fb74)
+        ;
+
+        
+    
+    
+            var marker_77be1092626d29691eb148df37786b49 = L.marker(
+                [24.466667, 54.366669],
+                {}
+            ).addTo(map_d323b0647d1d345eb886ed883c1694b6);
+        
+    
+        var popup_43c43e4c757012b3ff9645a40d6b2c4b = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_4c6aa1f57e254bd8b55ecaa8c8f88d07 = $(`<div id="html_4c6aa1f57e254bd8b55ecaa8c8f88d07" style="width: 100.0%; height: 100.0%;">Abu Dhabi</div>`)[0];
+                popup_43c43e4c757012b3ff9645a40d6b2c4b.setContent(html_4c6aa1f57e254bd8b55ecaa8c8f88d07);
+            
+        
+
+        marker_77be1092626d29691eb148df37786b49.bindPopup(popup_43c43e4c757012b3ff9645a40d6b2c4b)
+        ;
+
+        
+    
+    
+            var marker_0084c4187eb143254a28485d0e8395b0 = L.marker(
+                [50.0755, 14.4378],
+                {}
+            ).addTo(map_d323b0647d1d345eb886ed883c1694b6);
+        
+    
+        var popup_8f6fd76be9936e39c22062fce3d5768c = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_6ac6811f9d1841103bf625a61fe54b97 = $(`<div id="html_6ac6811f9d1841103bf625a61fe54b97" style="width: 100.0%; height: 100.0%;">Prague, Czech Republic</div>`)[0];
+                popup_8f6fd76be9936e39c22062fce3d5768c.setContent(html_6ac6811f9d1841103bf625a61fe54b97);
+            
+        
+
+        marker_0084c4187eb143254a28485d0e8395b0.bindPopup(popup_8f6fd76be9936e39c22062fce3d5768c)
+        ;
+
+        
+    
+    
+            var marker_1789c46968712eaf459446d1f9d6d9f6 = L.marker(
+                [52.52, 13.405],
+                {}
+            ).addTo(map_d323b0647d1d345eb886ed883c1694b6);
+        
+    
+        var popup_b26feb286ce981be14cd52de63e73865 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_fe3cc92c1e3068ccac677b261b0dcfde = $(`<div id="html_fe3cc92c1e3068ccac677b261b0dcfde" style="width: 100.0%; height: 100.0%;">Berlin, Germany</div>`)[0];
+                popup_b26feb286ce981be14cd52de63e73865.setContent(html_fe3cc92c1e3068ccac677b261b0dcfde);
+            
+        
+
+        marker_1789c46968712eaf459446d1f9d6d9f6.bindPopup(popup_b26feb286ce981be14cd52de63e73865)
+        ;
+
+        
+    
+    
+            var marker_ab7275f5566f2db2604646efc1eb0b75 = L.marker(
+                [47.4979, 19.0402],
+                {}
+            ).addTo(map_d323b0647d1d345eb886ed883c1694b6);
+        
+    
+        var popup_ef173a65427bc8a04eb68546d9dd285f = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_2074cb9f34c3988124341f254432e922 = $(`<div id="html_2074cb9f34c3988124341f254432e922" style="width: 100.0%; height: 100.0%;">Budapest</div>`)[0];
+                popup_ef173a65427bc8a04eb68546d9dd285f.setContent(html_2074cb9f34c3988124341f254432e922);
+            
+        
+
+        marker_ab7275f5566f2db2604646efc1eb0b75.bindPopup(popup_ef173a65427bc8a04eb68546d9dd285f)
+        ;
+
+        
+    
+    
+            var marker_cb8a22b8f3b6485c3cb3bfa80d9abfee = L.marker(
+                [41.9028, 12.4964],
+                {}
+            ).addTo(map_d323b0647d1d345eb886ed883c1694b6);
+        
+    
+        var popup_5c880396cb59ff99f8bc2d4a241dbd4f = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_47c2591d451c1ae2180923ed8d8b05b1 = $(`<div id="html_47c2591d451c1ae2180923ed8d8b05b1" style="width: 100.0%; height: 100.0%;">Rome, Italy</div>`)[0];
+                popup_5c880396cb59ff99f8bc2d4a241dbd4f.setContent(html_47c2591d451c1ae2180923ed8d8b05b1);
+            
+        
+
+        marker_cb8a22b8f3b6485c3cb3bfa80d9abfee.bindPopup(popup_5c880396cb59ff99f8bc2d4a241dbd4f)
+        ;
+
+        
+    
+    
+            var marker_a64c9d45dfe56d851715c39dbe482468 = L.marker(
+                [45.4642, 9.19],
+                {}
+            ).addTo(map_d323b0647d1d345eb886ed883c1694b6);
+        
+    
+        var popup_e1d02e1932b54cbc98fdd79d79b3a920 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_df18c85f3827f1cc34694208e6ff23bc = $(`<div id="html_df18c85f3827f1cc34694208e6ff23bc" style="width: 100.0%; height: 100.0%;">Milan, Italy</div>`)[0];
+                popup_e1d02e1932b54cbc98fdd79d79b3a920.setContent(html_df18c85f3827f1cc34694208e6ff23bc);
+            
+        
+
+        marker_a64c9d45dfe56d851715c39dbe482468.bindPopup(popup_e1d02e1932b54cbc98fdd79d79b3a920)
+        ;
+
+        
+    
+    
+            var marker_4872ccf3af36cd7b20aa096a521b73ab = L.marker(
+                [48.8566, 2.3522],
+                {}
+            ).addTo(map_d323b0647d1d345eb886ed883c1694b6);
+        
+    
+        var popup_29ca33fc08e95321f78e47256e0773fd = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_ac5cded35a1f4e52c1b6e9d9ef098eee = $(`<div id="html_ac5cded35a1f4e52c1b6e9d9ef098eee" style="width: 100.0%; height: 100.0%;">Paris, France</div>`)[0];
+                popup_29ca33fc08e95321f78e47256e0773fd.setContent(html_ac5cded35a1f4e52c1b6e9d9ef098eee);
+            
+        
+
+        marker_4872ccf3af36cd7b20aa096a521b73ab.bindPopup(popup_29ca33fc08e95321f78e47256e0773fd)
+        ;
+
+        
+    
+    
+            var marker_d9d15ced06958796d14e806c6ebddd02 = L.marker(
+                [42.3736, -72.5199],
+                {}
+            ).addTo(map_d323b0647d1d345eb886ed883c1694b6);
+        
+    
+        var popup_34aced67f92fcc59b44223d6ea7ecd42 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_52c3c3ab844ac910185aa5af2dee78f9 = $(`<div id="html_52c3c3ab844ac910185aa5af2dee78f9" style="width: 100.0%; height: 100.0%;">Amherst, MA, USA</div>`)[0];
+                popup_34aced67f92fcc59b44223d6ea7ecd42.setContent(html_52c3c3ab844ac910185aa5af2dee78f9);
+            
+        
+
+        marker_d9d15ced06958796d14e806c6ebddd02.bindPopup(popup_34aced67f92fcc59b44223d6ea7ecd42)
+        ;
+
+        
+    
+    
+            var marker_302f636b6f82bd5bfa6336a673d97ad8 = L.marker(
+                [37.7749, -122.4194],
+                {}
+            ).addTo(map_d323b0647d1d345eb886ed883c1694b6);
+        
+    
+        var popup_be7a90a44362dae04e94e412e6180959 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_1a430d95afe2f9301609b75e208e8587 = $(`<div id="html_1a430d95afe2f9301609b75e208e8587" style="width: 100.0%; height: 100.0%;">San Francisco, CA, USA</div>`)[0];
+                popup_be7a90a44362dae04e94e412e6180959.setContent(html_1a430d95afe2f9301609b75e208e8587);
+            
+        
+
+        marker_302f636b6f82bd5bfa6336a673d97ad8.bindPopup(popup_be7a90a44362dae04e94e412e6180959)
+        ;
+
+        
+    
+    
+            var marker_502a9cd995455d4cb203e9aa09457e51 = L.marker(
+                [42.827, -75.544],
+                {}
+            ).addTo(map_d323b0647d1d345eb886ed883c1694b6);
+        
+    
+        var popup_2f74ec4d35cc80b93605aa0623acd9f1 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_31eabfa085a22fd9b84bf7b1f57f8c8c = $(`<div id="html_31eabfa085a22fd9b84bf7b1f57f8c8c" style="width: 100.0%; height: 100.0%;">Hamilton, NY, USA</div>`)[0];
+                popup_2f74ec4d35cc80b93605aa0623acd9f1.setContent(html_31eabfa085a22fd9b84bf7b1f57f8c8c);
+            
+        
+
+        marker_502a9cd995455d4cb203e9aa09457e51.bindPopup(popup_2f74ec4d35cc80b93605aa0623acd9f1)
+        ;
+
+        
+    
+    
+            var marker_d8c6c408c38122aa23d44a919f1efccb = L.marker(
+                [38.8951, -77.0364],
+                {}
+            ).addTo(map_d323b0647d1d345eb886ed883c1694b6);
+        
+    
+        var popup_b6e2fb0ffbd0c6da019204e255d5ef76 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_5e6bd7f23ec7473b1072b93ae1893d63 = $(`<div id="html_5e6bd7f23ec7473b1072b93ae1893d63" style="width: 100.0%; height: 100.0%;">Washington D.C., USA</div>`)[0];
+                popup_b6e2fb0ffbd0c6da019204e255d5ef76.setContent(html_5e6bd7f23ec7473b1072b93ae1893d63);
+            
+        
+
+        marker_d8c6c408c38122aa23d44a919f1efccb.bindPopup(popup_b6e2fb0ffbd0c6da019204e255d5ef76)
+        ;
+
+        
+    
+    
+            var marker_bbd22b820d14df3043ec84a8dfa179bf = L.marker(
+                [30.033, 31.2357],
+                {}
+            ).addTo(map_d323b0647d1d345eb886ed883c1694b6);
+        
+    
+        var popup_5684018f814024be3d79b6c1c0fc9c08 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_df44aefe70a36c8f404ccfce9985500f = $(`<div id="html_df44aefe70a36c8f404ccfce9985500f" style="width: 100.0%; height: 100.0%;">Cairo, Egypt</div>`)[0];
+                popup_5684018f814024be3d79b6c1c0fc9c08.setContent(html_df44aefe70a36c8f404ccfce9985500f);
+            
+        
+
+        marker_bbd22b820d14df3043ec84a8dfa179bf.bindPopup(popup_5684018f814024be3d79b6c1c0fc9c08)
+        ;
+
+        
+    
+    
+            var marker_7585732ff4ba696f357f834545eeca76 = L.marker(
+                [11.9139, 79.8145],
+                {}
+            ).addTo(map_d323b0647d1d345eb886ed883c1694b6);
+        
+    
+        var popup_af70b9cc9404cbf4a5796a963917c792 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_dde7c9b621f48fb83b762ef4138d9ee4 = $(`<div id="html_dde7c9b621f48fb83b762ef4138d9ee4" style="width: 100.0%; height: 100.0%;">Pondicherry, India</div>`)[0];
+                popup_af70b9cc9404cbf4a5796a963917c792.setContent(html_dde7c9b621f48fb83b762ef4138d9ee4);
+            
+        
+
+        marker_7585732ff4ba696f357f834545eeca76.bindPopup(popup_af70b9cc9404cbf4a5796a963917c792)
+        ;
+
+        
+    
+    
+            var marker_f0637f3e3f1fb8c6aa7f60202454d936 = L.marker(
+                [27.033, 88.1334],
+                {}
+            ).addTo(map_d323b0647d1d345eb886ed883c1694b6);
+        
+    
+        var popup_528edcd6f2d0054a02ed0c6dda0b90c5 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_608d973ca9a6c0297249c02053becade = $(`<div id="html_608d973ca9a6c0297249c02053becade" style="width: 100.0%; height: 100.0%;">Darjeeling, India</div>`)[0];
+                popup_528edcd6f2d0054a02ed0c6dda0b90c5.setContent(html_608d973ca9a6c0297249c02053becade);
+            
+        
+
+        marker_f0637f3e3f1fb8c6aa7f60202454d936.bindPopup(popup_528edcd6f2d0054a02ed0c6dda0b90c5)
+        ;
+
+        
+    
+    
+            var marker_44bdeca4aa9b8e775cfc4ee3063f3d01 = L.marker(
+                [22.5726, 88.3639],
+                {}
+            ).addTo(map_d323b0647d1d345eb886ed883c1694b6);
+        
+    
+        var popup_e542384a6df9bf026fe70406cf8d1f2f = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_9a2af0cbb57cfedbca6fee5b8cd81380 = $(`<div id="html_9a2af0cbb57cfedbca6fee5b8cd81380" style="width: 100.0%; height: 100.0%;">Calcutta, India</div>`)[0];
+                popup_e542384a6df9bf026fe70406cf8d1f2f.setContent(html_9a2af0cbb57cfedbca6fee5b8cd81380);
+            
+        
+
+        marker_44bdeca4aa9b8e775cfc4ee3063f3d01.bindPopup(popup_e542384a6df9bf026fe70406cf8d1f2f)
+        ;
+
+        
+    
+    
+            var marker_28e50f409b7beb2603858a540d714dd8 = L.marker(
+                [45.4408, 12.3155],
+                {}
+            ).addTo(map_d323b0647d1d345eb886ed883c1694b6);
+        
+    
+        var popup_890eb35e1346030c402f768a5f0032be = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_83255fa6c2d7ef35eb734444798b56a6 = $(`<div id="html_83255fa6c2d7ef35eb734444798b56a6" style="width: 100.0%; height: 100.0%;">Venice, Italy</div>`)[0];
+                popup_890eb35e1346030c402f768a5f0032be.setContent(html_83255fa6c2d7ef35eb734444798b56a6);
+            
+        
+
+        marker_28e50f409b7beb2603858a540d714dd8.bindPopup(popup_890eb35e1346030c402f768a5f0032be)
+        ;
+
+        
+    
+    
+            var marker_88dc47d82d6baf8582b6d34b59d7b557 = L.marker(
+                [52.3676, 4.9041],
+                {}
+            ).addTo(map_d323b0647d1d345eb886ed883c1694b6);
+        
+    
+        var popup_756a1c86fe557e26ff5fe80660a9bd51 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_d8aa235ed1775423acbcfb8720364330 = $(`<div id="html_d8aa235ed1775423acbcfb8720364330" style="width: 100.0%; height: 100.0%;">Amsterdam, Netherlands</div>`)[0];
+                popup_756a1c86fe557e26ff5fe80660a9bd51.setContent(html_d8aa235ed1775423acbcfb8720364330);
+            
+        
+
+        marker_88dc47d82d6baf8582b6d34b59d7b557.bindPopup(popup_756a1c86fe557e26ff5fe80660a9bd51)
+        ;
+
+        
+    
+    
+            var marker_b28b5051108b04bba4087fe14d8ec07b = L.marker(
+                [48.1486, 17.1077],
+                {}
+            ).addTo(map_d323b0647d1d345eb886ed883c1694b6);
+        
+    
+        var popup_b88065bae3ee61d903469f605d747cf8 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_744538200c40a24aeb7f2c18062f3384 = $(`<div id="html_744538200c40a24aeb7f2c18062f3384" style="width: 100.0%; height: 100.0%;">Bratislava, Slovakia</div>`)[0];
+                popup_b88065bae3ee61d903469f605d747cf8.setContent(html_744538200c40a24aeb7f2c18062f3384);
+            
+        
+
+        marker_b28b5051108b04bba4087fe14d8ec07b.bindPopup(popup_b88065bae3ee61d903469f605d747cf8)
+        ;
+
+        
+    
+    
+            var marker_d9bc3a869ab2df14ff1470cc40a22af2 = L.marker(
+                [42.3601, -71.0589],
+                {}
+            ).addTo(map_d323b0647d1d345eb886ed883c1694b6);
+        
+    
+        var popup_9dda3ff5d8c73499ee18f42eac169e0b = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_1bd8124b57f8fcad87c3d1239aeaf297 = $(`<div id="html_1bd8124b57f8fcad87c3d1239aeaf297" style="width: 100.0%; height: 100.0%;">Boston, MA, USA</div>`)[0];
+                popup_9dda3ff5d8c73499ee18f42eac169e0b.setContent(html_1bd8124b57f8fcad87c3d1239aeaf297);
+            
+        
+
+        marker_d9bc3a869ab2df14ff1470cc40a22af2.bindPopup(popup_9dda3ff5d8c73499ee18f42eac169e0b)
+        ;
+
+        
+    
+    
+            var marker_b3a64541b6bce0e2b3eecb4f5882bd56 = L.marker(
+                [40.7128, -74.006],
+                {}
+            ).addTo(map_d323b0647d1d345eb886ed883c1694b6);
+        
+    
+        var popup_ed96b33574e51862549444f32e7b646c = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_318f5c8127fb3260e3c654ef343d763a = $(`<div id="html_318f5c8127fb3260e3c654ef343d763a" style="width: 100.0%; height: 100.0%;">New York City, NY, USA</div>`)[0];
+                popup_ed96b33574e51862549444f32e7b646c.setContent(html_318f5c8127fb3260e3c654ef343d763a);
+            
+        
+
+        marker_b3a64541b6bce0e2b3eecb4f5882bd56.bindPopup(popup_ed96b33574e51862549444f32e7b646c)
+        ;
+
+        
+    
+    
+            var marker_de50debb3fba55df18c9287fd28f4eae = L.marker(
+                [41.7658, -72.6734],
+                {}
+            ).addTo(map_d323b0647d1d345eb886ed883c1694b6);
+        
+    
+        var popup_4d609f3f0ab4ce8ac5fb838563ea7312 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_cd5d8fc727c8aebac8f155dc74c60f2d = $(`<div id="html_cd5d8fc727c8aebac8f155dc74c60f2d" style="width: 100.0%; height: 100.0%;">Hartford, CT, USA</div>`)[0];
+                popup_4d609f3f0ab4ce8ac5fb838563ea7312.setContent(html_cd5d8fc727c8aebac8f155dc74c60f2d);
+            
+        
+
+        marker_de50debb3fba55df18c9287fd28f4eae.bindPopup(popup_4d609f3f0ab4ce8ac5fb838563ea7312)
+        ;
+
+        
+    
+</script>
+</html>
